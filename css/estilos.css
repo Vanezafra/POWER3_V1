@@ -1,0 +1,59 @@
+body {
+  font-family: Georgia, serif;
+  background-color: #aed581;
+  color: #355306;
+}
+
+h1, h2, h3, h4 {
+  color: #214306;
+}
+
+#titulo-principal {
+  padding: 20px 0;
+  border-bottom: 3px solid #15b05b;
+  display: inline-block;
+}
+
+.portada-inicio {
+  max-width: 680px;
+  width: 100%;
+  height: auto;
+  display: block;
+  margin: 0 auto;
+  border-radius: 8px;
+}
+
+.card .card-image img {
+  width: 100%;
+  height: 320px;
+  object-fit: cover;
+}
+
+.card .card-image .card-title {
+  background-color: #1b5e20;
+  padding: 10px 16px;
+}
+
+main {
+  min-height: 75vh;
+  padding-bottom: 40px;
+}
+
+footer.page-footer {
+  margin-top: 30px;
+}
+
+nav .brand-logo {
+  font-size: 1.8rem;
+}
+
+nav ul a {
+  font-size: 0.95rem;
+}
+
+nav a.sidenav-trigger {
+  display: block;
+  color: #fff;
+  font-size: 28px;
+  line-height: 64px;
+}

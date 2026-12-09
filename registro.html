@@ -1,0 +1,174 @@
+<!-- Básico -->
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Power 3 | Registro</title>
+
+  <!-- Compiled and minified CSS -->
+  <link rel="stylesheet" href="css/materialize.min.css">
+  <link rel="stylesheet" href="css/estilos.css">
+
+  <!-- Import Google Icon Font -->
+  <link href="https://fonts.googleapis.com/icon?family=Material+Icons" rel="stylesheet">
+</head>
+
+<body>
+  <header>
+    <nav class="lime darken-3">
+      <div class="nav-wrapper container">
+        <a href="index.html" class="brand-logo">POWER3</a>
+        <a href="#" data-target="mobile-nav" class="sidenav-trigger">☰</a>
+        <ul class="right hide-on-med-and-down">
+          <li><a href="index.html">Inicio</a></li>
+          <li><a href="nosotros.html">Sobre Nosotros</a></li>
+          <li><a href="productos.html">Productos</a></li>
+          <li><a href="contacto.html">Contáctanos</a></li>
+          <li><a href="#modal-login" class="modal-trigger">Inicio de sesión</a></li>
+          <li><a href="sitios.html">Sitios de interés</a></li>
+        </ul>
+      </div>
+    </nav>
+    <ul class="sidenav" id="mobile-nav">
+      <li><a href="index.html">Inicio</a></li>
+      <li><a href="nosotros.html">Sobre Nosotros</a></li>
+      <li><a href="productos.html">Productos</a></li>
+      <li><a href="contacto.html">Contáctanos</a></li>
+      <li><a href="#modal-login" class="modal-trigger">Inicio de sesión</a></li>
+      <li><a href="sitios.html">Sitios de interés</a></li>
+    </ul>
+  </header>
+
+ <!-- Formulario de registro -->
+  <main class="container section">
+    <h1 id="titulo-principal" class="center-align">Registro de usuarios</h1>
+    <p class="center-align flow-text">Únete a la comunidad de POWER3 para acceder a más beneficios.</p>
+   
+    <div class="row">
+      <div class="col s12 m8 offset-m2">
+        <div class="card-panel">
+          <form id="formRegistro">
+            <div class="row">
+              <div class="input-field col s12">
+                <input type="text" id="nombreCompleto" class="validate" required>
+                <label for="nombreCompleto">Nombre completo</label>
+              </div>
+            </div>
+
+            <div class="row">
+              <div class="input-field col s12">
+                <input type="text" id="documento" class="validate" required>
+                <label for="documento">Documento de identificación</label>
+              </div>
+            </div>
+
+            <div class="row">
+              <div class="input-field col s12">
+                <input type="email" id="correoRegistro" class="validate" required>
+                <label for="correoRegistro">Correo electrónico</label>
+                <span class="helper-text" data-error="Ingresa un correo válido" data-success="Correcto"></span>
+              </div>
+            </div>
+
+            <div class="row">
+              <div class="input-field col s12">
+                <input type="text" id="usuarioRegistro" class="validate" required>
+                <label for="usuarioRegistro">Usuario</label>
+              </div>
+            </div>
+
+            <div class="row">
+              <div class="input-field col s12 m6">
+                <input type="password" id="claveRegistro" minlength="8" class="validate" required>
+                <label for="claveRegistro">Contraseña</label>
+              </div>
+
+              <div class="input-field col s12 m6">
+                <input type="password" id="confirmaClave" class="validate" required>
+                <label for="confirmaClave">Confirmar contraseña</label>
+              </div>
+            </div>
+
+            <div class="section">
+              <button type="submit" class="btn waves-effect waves-light lime darken-3">
+                Registrarme
+              </button>
+              <a href="index.html" class="btn-flat waves-effect">
+                Cancelar
+              </a>
+            </div>
+
+            <div id="respuestaRegistro" class="section"></div>
+          </form>
+        </div>
+      </div>
+    </div>
+  </main>
+  <!-- Footer -->
+  <footer class="page-footer lime darken-3">
+    <div class="container">
+      <div class="row">
+        <div class="col s12 m8">
+          <h5 class="black-text">POWER3</h5>
+          <p class="black-text">
+            Movilidad sostenible con autos eléctricos, híbridos y bicicletas para la ciudad.
+          </p>
+          <p class="black-text">
+            <strong>Ubicación:</strong> El Poblado, Medellín — Carrera 43B # 12Sur-09
+          </p>
+        </div>
+      </div>
+    </div>
+
+    <div class="footer-copyright">
+      <div class="container">
+        © 2026 POWER3 · El Poblado, Medellín
+      </div>
+    </div>
+  </footer>
+
+  <!-- Ventana Modal -->
+  <div id="modal-login" class="modal">
+    <div class="modal-content">
+      <h4>Área de cliente</h4>
+      <p>Acceder a tu cuenta POWER3</p>
+
+      <form id="formLogin">
+        <div class="row">
+          <div class="input-field col s12">
+            <i class="material-icons prefix">account_circle</i>
+            <input id="usuarioLogin" type="text" class="validate" required>
+            <label for="usuarioLogin">Usuario</label>
+          </div>
+        </div>
+
+        <div class="row">
+          <div class="input-field col s12">
+            <i class="material-icons prefix">key</i>
+            <input id="claveLogin" type="password" class="validate" required>
+            <label for="claveLogin">Contraseña</label>
+          </div>
+        </div>
+
+        <div class="row">
+          <div class="col s12">
+            <button type="submit" class="btn waves-effect waves-light lime darken-3">Ingresar</button>
+            <a href="#!" class="modal-close btn-flat waves-effect">Cancelar</a>
+          </div>
+        </div>
+      </form>
+    </div>
+
+    <div class="modal-footer">
+      <span class="left" style="padding-left: 24px; line-height: 36px;">
+        ¿Aún no estás registrado? <a href="registro.html">Regístrate aquí</a>
+      </span>
+    </div>
+  </div>
+
+  <script src="js/materialize.min.js"></script>
+  <script src="js/funciones.js"></script>
+</body>
+</html>
